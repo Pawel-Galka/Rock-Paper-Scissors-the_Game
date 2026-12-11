@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9fc108e313ea19b41bf3d86fc86c940f, type: 3}
+  m_Name: CardArtLibrary
+  m_EditorClassIdentifier: Assembly-CSharp::TheRPS.UI.CardArtLibrary
+  entries:
+  - Card: 1
+    Sprite: {fileID: 21300000, guid: 802d8c947c090be45912f850e6caf4bb, type: 3}
+  - Card: 2
+    Sprite: {fileID: 21300000, guid: 8b3049cb5f6a8164aa6f067620cd4dd0, type: 3}
+  - Card: 3
+    Sprite: {fileID: 21300000, guid: 3a7ea297809ef9c4e8074d789ae4826d, type: 3}
+  - Card: 4
+    Sprite: {fileID: 21300000, guid: c27f8fdc2d64fb1459abf781f79de948, type: 3}
+  - Card: 5
+    Sprite: {fileID: 21300000, guid: 506d046586581e14fba09aa6b4903747, type: 3}
+  - Card: 6
+    Sprite: {fileID: 21300000, guid: 83ab34559d628484d86fd361c38dd472, type: 3}
+  - Card: 7
+    Sprite: {fileID: 21300000, guid: 8a2a162cc1862fa42bb9db88379b2e8d, type: 3}
+  - Card: 8
+    Sprite: {fileID: 21300000, guid: 04686e91702f09a4caa8b1e627415cef, type: 3}
+  blankCard: {fileID: 21300000, guid: 0da70bf3c380c574296932d787325e54, type: 3}
+  cardBack: {fileID: 21300000, guid: bbe9b3d722e0f7a45b5b05fed41ac519, type: 3}
